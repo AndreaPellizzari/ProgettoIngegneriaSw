@@ -118,23 +118,42 @@ Below are some demonstrations of how the software platform works, with regard to
 _Di seguito vengono fornite alcune dimostrazioni del funzionamento della piattaforma software, rispetto all'utilizzo client, medico. Ogni dimostrazione si riferisce alle pagine rispettive degli utenti._
 _Per ulteriori informazioni rispetto l'utilizzo del sistema software consultare [Documentazione](https://github.com/lorenzogasparini/ProgettoIngegneriaSw/blob/main/doc/Documentazione.pdf)_.
 
+<figure>
+  <video src="https://github.com/user-attachments/assets/33a11624-9a02-4e97-9718-4cf00770c14a" controls="controls" style="max-width: 100%;">
+  </video>
+  <figcaption"><i>Demonstration of the welcome screen, login screen, and homepage.</i></figcaption>
+</figure>
+<br>
+<br>
+<figure>
+  <video src="https://github.com/user-attachments/assets/d61ae01a-4a03-463a-a25e-cc68a7c7bbd5" controls="controls" style="max-width: 100%;">
+  </video>
+  <figcaption><i>Demonstration of the user's homepage, detection and therapies handling pages.</i></figcaption>
+</figure>
+<br>
+<br>
+<figure>
+  <video src="https://github.com/user-attachments/assets/c8dfc351-160d-4d45-bae9-0842e127bf05" controls="controls" style="max-width: 100%;">
+  </video>
+  <figcaption><i>Demonstration of the doctor's homepage, doctor's therapie, alerts and detections handling pages.</i></figcaption>
+</figure>
+<!--
 <p align="center">
   <img src="https://github.com/lorenzogasparini/ProgettoIngegneriaSw/blob/main/doc/demo/homepage.gif"/>
   <br>
-  <em>Demonstration of the welcome screen, login screen, and homepage.</em>
+  <em></em>
 </p>
-
 <p align="center">
   <img src="https://github.com/lorenzogasparini/ProgettoIngegneriaSw/blob/main/doc/demo/userDemo.gif"/>
   <br>
-  <em>Demonstration of the user's homepage, detection and therapies hangling pages.</em>
+  <em></em>
 </p>
-
 <p align="center">
   <img src="https://github.com/lorenzogasparini/ProgettoIngegneriaSw/blob/main/doc/demo/doctorDemo.gif"/>
   <br>
-  <em>Demonstration of the doctor's homepage, doctor's therapie, alerts and detections handling pages.</em>
+  <em></em>
 </p>
+-->
 
 <!-- ROADMAP -->
 ## Roadmap
